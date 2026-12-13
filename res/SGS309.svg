@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="380" viewBox="0 0 420 380">
+<rect width="420" height="380" fill="#1f1f1f"/>
+<rect x="5" y="5" width="410" height="370" rx="4" fill="none" stroke="#555" stroke-width="1"/>
+<text x="210" y="16" fill="#f0f0f0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle">SGS 309</text>
+<text x="14" y="44" fill="#9fc0e8" font-family="Arial, sans-serif" font-size="8" font-weight="bold" text-anchor="start">Frequency Shifter</text>
+<text x="38" y="48" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Signal</text>
+<text x="108" y="48" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Source</text>
+<text x="178" y="48" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Ref In</text>
+<text x="248" y="48" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Ref Freq</text>
+<text x="318" y="48" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Ref CV</text>
+<text x="378" y="48" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">CV Atten</text>
+<text x="38" y="100" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Ref FM</text>
+<text x="108" y="100" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">FM Amt</text>
+<text x="178" y="100" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Up 1</text>
+<text x="248" y="100" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Up 2</text>
+<text x="318" y="100" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Down 1</text>
+<text x="378" y="100" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Down 2</text>
+<text x="14" y="224" fill="#9fc0e8" font-family="Arial, sans-serif" font-size="8" font-weight="bold" text-anchor="start">Balanced Modulator</text>
+<text x="28" y="192" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Carrier</text>
+<text x="84" y="192" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Modulator</text>
+<text x="140" y="192" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Source</text>
+<text x="196" y="192" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Ref Freq</text>
+<text x="252" y="192" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Ref CV</text>
+<text x="308" y="192" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">CV Atten</text>
+<text x="364" y="192" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Amount</text>
+<text x="28" y="248" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Amt CV</text>
+<text x="84" y="248" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Amt Atten</text>
+<text x="140" y="248" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Var 1</text>
+<text x="196" y="248" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Var 2</text>
+<text x="252" y="248" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Ring 1</text>
+<text x="308" y="248" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Ring 2</text>
+</svg>

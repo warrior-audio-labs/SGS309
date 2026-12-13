@@ -1,0 +1,26 @@
+{
+  "slug": "SGS309",
+  "name": "SGS 309",
+  "version": "2.0.0",
+  "license": "GPL-3.0-or-later",
+  "brand": "Warrior Audio Labs",
+  "author": "Warrior Audio Labs",
+  "authorEmail": "",
+  "authorUrl": "https://github.com/warrior-audio-labs",
+  "pluginUrl": "https://github.com/warrior-audio-labs/SGS309",
+  "manualUrl": "https://github.com/warrior-audio-labs/SGS309",
+  "sourceUrl": "https://github.com/warrior-audio-labs/SGS309",
+  "donateUrl": "",
+  "changelogUrl": "",
+  "modules": [
+    {
+      "slug": "SGS309",
+      "name": "SGS 309",
+      "description": "Frequency Shifter and Balanced Modulator \u2014 simultaneous up/down frequency shifting and ring modulation, in the Buchla 285e manner, accessible for RackAccess.",
+      "tags": [
+        "Effect",
+        "Utility"
+      ]
+    }
+  ]
+}
