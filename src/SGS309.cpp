@@ -11,6 +11,7 @@ struct SGS309 : Module {
 	enum ParamId {
 		SH_SOURCE, SH_FREQ, SH_CV_ATTEN, SH_FM_AMT,
 		BAL_SOURCE, BAL_FREQ, BAL_CV_ATTEN, AMT, AMT_ATTEN,
+		BYPASS_PARAM,
 		PARAMS_LEN
 	};
 	enum InputId { SH_SIGNAL, SH_REF_IN, SH_REF_CV, SH_REF_FM, BAL_CARRIER, BAL_MOD, BAL_REF_CV, AMT_CV, INPUTS_LEN };
@@ -93,6 +94,7 @@ struct SGS309 : Module {
 		configParam<AmountQuantity>(AMT, 0.f, 1.f, 0.f, "Modulation amount");
 		configParam(AMT_ATTEN, -1.f, 1.f, 1.f, "Modulation CV attenuverter", "%", -100.f, 100.f);
 		paramQuantities[BAL_SOURCE]->randomizeEnabled = false;
+		configSwitch(BYPASS_PARAM, 0.f, 1.f, 0.f, "Bypass", {"Off", "On"});
 
 		configInput(SH_SIGNAL, "Frequency shifter signal input");
 		configInput(SH_REF_IN, "Frequency shifter reference input");
@@ -136,6 +138,26 @@ struct SGS309 : Module {
 		effBalFreq = clampf(knobHz(BAL_FREQ) + bipolarParam(BAL_CV_ATTEN) * balCv * 1000.f, 0.f, 1000.f);
 
 		float shIn = clampf(sanitizef(inputs[SH_SIGNAL].getVoltage()), -10.f, 10.f);
+		bool bypass = params[BYPASS_PARAM].getValue() > 0.5f;
+		if (bypass) {
+			// Global dry-through bypass: pass original unaffected signals through.
+			outputs[UP1].setVoltage(shIn);
+			outputs[UP2].setVoltage(shIn);
+			outputs[DOWN1].setVoltage(shIn);
+			outputs[DOWN2].setVoltage(shIn);
+			float carrier = clampf(sanitizef(inputs[BAL_CARRIER].getVoltage()), -10.f, 10.f);
+			outputs[VAR1].setVoltage(carrier);
+			outputs[VAR2].setVoltage(carrier);
+			outputs[RING1].setVoltage(carrier);
+			outputs[RING2].setVoltage(carrier);
+			// Keep modulator phase advancing so re-enable is smooth.
+			balPhase += effBalFreq * dt;
+			balPhase -= std::floor(balPhase);
+			effAmount = clamp01(sanitizef(params[AMT].getValue()) +
+				(inputs[AMT_CV].isConnected() ? bipolarParam(AMT_ATTEN) * clampf(sanitizef(inputs[AMT_CV].getVoltage()), -10.f, 10.f) / 10.f : 0.f));
+			return;
+		}
+
 		float up, down;
 		if (intParam(SH_SOURCE, 0, 1) == 1) {
 			// External quadrature pair derived from the reference signal.
@@ -211,6 +233,7 @@ struct SGS309Widget : ModuleWidget {
 		addOutput(createOutputCentered<PJ301MPort>(Vec(196.f, 264.f), module, SGS309::VAR2));
 		addOutput(createOutputCentered<PJ301MPort>(Vec(252.f, 264.f), module, SGS309::RING1));
 		addOutput(createOutputCentered<PJ301MPort>(Vec(308.f, 264.f), module, SGS309::RING2));
+		addParam(createParamCentered<CKSS>(Vec(364.f, 264.f), module, SGS309::BYPASS_PARAM));
 	}
 };
 

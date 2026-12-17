@@ -29,4 +29,5 @@
 <text x="196" y="248" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Var 2</text>
 <text x="252" y="248" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Ring 1</text>
 <text x="308" y="248" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Ring 2</text>
+<text x="364" y="248" fill="#d8d8d8" font-family="Arial, sans-serif" font-size="7" font-weight="normal" text-anchor="middle">Bypass</text>
 </svg>
